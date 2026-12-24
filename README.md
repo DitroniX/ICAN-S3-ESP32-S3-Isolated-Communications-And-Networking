@@ -4,7 +4,9 @@
 
 **Fast. Concurrent. Connected.**
 
-**ICAN S3** is a powerful, flexible ESP32-S3 platform designed for fast, concurrent communications. Bring galvanically isolated RS485, CAN and selectable TTL/RS232 together with Ethernet, Wi-Fi, sensors and local storage — with PoE support and a wide 5–60 V DC operating range.
+**ICAN S3** is a powerful, flexible ESP32-S3 platform designed for fast, concurrent communications.
+
+Bring galvanically isolated RS485, CAN and selectable TTL/RS232 together with Ethernet, Wi-Fi, sensors and local storage — with PoE support and a wide 5–60 V DC operating range.
 
 *Preliminary project overview — the features below describe the planned board.*
 
