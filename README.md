@@ -1,6 +1,8 @@
 # ICAN S3 ESP32-S3 Isolated Communications And Networking
 
-**ICAN S3** connects serial equipment, sensors and networks through an ESP32-S3 platform, combining galvanically isolated RS485, CAN and selectable TTL/RS232 with Ethernet, Wi-Fi and local storage. It provides a flexible foundation for monitoring, data logging and communication gateways.
+**Fast. Concurrent. Connected.**
+
+**ICAN S3** is a powerful, flexible ESP32-S3 platform designed for fast, concurrent communications. Bring galvanically isolated RS485, CAN and selectable TTL/RS232 together with Ethernet, Wi-Fi, sensors and local storage — with PoE support and a wide 5–60 V DC operating range.
 
 *Preliminary project overview — the features below describe the planned board.*
 
