@@ -66,10 +66,10 @@
 <text x="767" y="769" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Firmware must service traffic concurrently</text>
 <rect x="745" y="855" width="650" height="150" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2"/>
 <rect x="746" y="867" width="5" height="126" rx="2" fill="#B34568" stroke="#B34568" stroke-width="2"/>
-<text x="767" y="898" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#B34568" font-weight="700">1-WIRE | BATTERY TEMPERATURE PROBES</text>
-<text x="767" y="934" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">3.3 V / DATA / GND · three-wire probe connector</text>
-<text x="767" y="964" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Pull-up and connector protection to design</text>
-<text x="767" y="994" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Planned · controller ground · GPIO to allocate</text>
+<text x="767" y="898" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#B34568" font-weight="700">DEDICATED 1-WIRE | PLANNED</text>
+<text x="767" y="934" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">3.3 V / DATA / controller GND · three-wire port</text>
+<text x="767" y="964" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Example use: temperature probes</text>
+<text x="767" y="994" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">GPIO / pull-up / connector protection to finalize</text>
 <text x="765" y="1040" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#B34568" font-weight="400">Expansion: 8 I/O + 3 ADC · GPIO1 / 5 / 6 / 7 candidates</text>
 <text x="765" y="1067" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#596579" font-weight="400">Reserve one GPIO for 1-Wire · GPIO46 conditional</text>
 <path d="M1050 835 L1050 855" stroke="#B34568" stroke-width="3" fill="none"/>
