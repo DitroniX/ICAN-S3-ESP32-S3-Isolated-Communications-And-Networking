@@ -8,11 +8,11 @@
 
 *Preliminary project overview — the features below describe the planned board.*
 
-**Target availability: February 2027.** Follow [Project updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates) for release news.
+**Target availability: February 2027.** Follow [Updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates) for release news.
 
 ## Find a guide
 
-[Wiki home](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki) · [Board devices and interfaces](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces) · [Board devices and functions](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Functions) · [Hardware specifications](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Hardware-Specifications) · [Project updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates)
+[Wiki home](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki) · [Board devices and interfaces](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces) · [Board devices and functions](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Functions) · [Hardware specifications](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Hardware-Specifications) · [Updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates)
 
 ## Board at a glance
 
