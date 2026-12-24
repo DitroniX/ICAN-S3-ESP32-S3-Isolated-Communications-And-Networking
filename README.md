@@ -8,7 +8,7 @@
 
 ## Find a guide
 
-[Wiki home](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki) · [Board devices and interfaces](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces) · [Board devices and functions](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Functions) · [Project updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates)
+[Wiki home](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki) · [Board devices and interfaces](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces) · [Board devices and functions](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Functions) · [Hardware specifications](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Hardware-Specifications) · [Project updates](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Updates)
 
 ## Board at a glance
 
@@ -27,11 +27,47 @@
 
 [![ICAN S3 conceptual devices and interfaces overview, draft 07](Images/ICAN%20S3%20Devices%20and%20Interfaces%20-%20Draft%2007.png)](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces)
 
-## Example applications
+## Main devices and interfaces
 
+| Main device | Interface or function |
+| --- | --- |
+| ESP32-S3-WROOM-1U-N16R8 | Controller, Wi-Fi and Bluetooth LE. |
+| W5500 and microSD | Ethernet and local storage, sharing SPI with separate chip selects. |
+| CA-IS2092W | Galvanically isolated RS485. |
+| CA-IS3062VW | Galvanically isolated CAN with integrated isolated power. |
+| SP3232E | Bipolar RS232 for the selectable isolated TTL/RS232 port. |
+| ADS1115 | Four-channel ADC, including battery-bus voltage monitoring. |
+| TCA6408A | Eight additional digital I/O. |
+| DS3231, TMP102 and EEPROM | Timekeeping, board temperature and configuration storage. |
+| CH343P | USB-C programming and debug bridge. |
+| Dedicated 1-Wire | 3.3 V, data and ground for compatible devices. |
+
+## Draft hardware specifications
+
+| Item | Details |
+| --- | --- |
+| Processing and memory | ESP32-S3-WROOM-1U-N16R8, 16 MB flash and 8 MB PSRAM. |
+| Communication resources | Three UARTs and a separate TWAI Classic CAN controller. |
+| DC input | 5–60 V DC operating range; 75 V maximum input. |
+| Supply rails | Regulated 5 V, 3.3 V LDO and direct 5 V auxiliary output. |
+| Network power option | Optional isolated PoE. |
+| Sensing and expansion | Four ADC channels, eight digital expansion I/O and dedicated 1-Wire. |
+
+[Full draft hardware specifications](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Hardware-Specifications)
+
+## Where can ICAN be used?
+
+- Homes and smart-building monitoring.
+- Education, STEM projects and development laboratories.
+- Offices and commercial installations.
+- Industrial equipment and factory data collection.
+- Farms, greenhouses and remote sensor installations.
+- Solar, battery-storage and off-grid monitoring projects.
+- EV-charging equipment and energy-system integration projects.
 - Concurrent communication gateways between RS485, CAN, serial equipment and Ethernet.
-- Battery-system monitoring and protocol integration using suitable firmware.
-- Sensor monitoring, local data logging and remote telemetry.
+- Local data logging and remote telemetry.
+
+Supported protocols and integrations depend on the application firmware and connected equipment.
 
 ## Repository folders
 
@@ -45,7 +81,7 @@
 
 ## Licence
 
-[GNU General Public License v3.0](LICENSE), matching the IPEM S3 project.
+[GNU General Public License v3.0](LICENSE).
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology**
 
