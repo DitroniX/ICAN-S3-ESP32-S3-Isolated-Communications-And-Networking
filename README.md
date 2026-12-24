@@ -78,7 +78,7 @@ Supported protocols and integrations depend on the application firmware and conn
 
 - [Code](Code/) — placeholder for future firmware and examples.
 - [Documents](Documents/) — component datasheets and S3 module certification references.
-- [Images](Images/) — current board overview and archived earlier versions.
+- [Images](Images/) — current logo, product illustration, board overview and brochure preview.
 
 ## Reference documents
 
