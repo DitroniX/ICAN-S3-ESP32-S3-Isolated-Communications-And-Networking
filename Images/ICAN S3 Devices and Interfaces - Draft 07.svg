@@ -35,7 +35,6 @@
 <text x="1752" y="298" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#087F80" font-weight="700">TCA6408A</text>
 <text x="1752" y="334" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">8-bit I/O expander · 0x21</text>
 <text x="1752" y="364" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">INT GPIO4 · external I/O</text>
-<text x="1752" y="394" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">ESPKnack reference circuit</text>
 <path d="M280 455 L1920 455" stroke="#087F80" stroke-width="4" fill="none"/>
 <path d="M280 435 L280 455" stroke="#087F80" stroke-width="3" fill="none"/>
 <rect x="276" y="451" width="8" height="8" rx="4" fill="#087F80" stroke="#087F80" stroke-width="2"/>
@@ -70,7 +69,7 @@
 <rect x="745" y="570" width="650" height="265" rx="12" fill="#FFFFFF" stroke="#241B41" stroke-width="2"/>
 <rect x="746" y="582" width="5" height="241" rx="2" fill="#241B41" stroke="#241B41" stroke-width="2"/>
 <text x="767" y="613" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#241B41" font-weight="700">ESP32-S3-WROOM-1U</text>
-<text x="767" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">S3 retained · Wi-Fi / Bluetooth LE</text>
+<text x="767" y="649" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Wi-Fi / Bluetooth LE</text>
 <text x="767" y="679" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">UART0 debug · UART1 RS485 · UART2 serial</text>
 <text x="767" y="709" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">TWAI controller for CAN; no UART consumed</text>
 <text x="767" y="739" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Independent UART / CAN receive buffers</text>
@@ -147,7 +146,7 @@
 <text x="1500" y="1072" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#673E91" font-weight="400">Port grounds are isolated from controller and each other.</text>
 <text x="90" y="1107" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#596579" font-weight="400">Common controller ground: battery negative / logic / USB. Isolation barriers shown conceptually; not physical placement.</text>
 <rect x="60" y="1120" width="2080" height="320" rx="12" fill="#FFF5D8" stroke="#D6AA4D" stroke-width="2"/>
-<text x="90" y="1163" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#805718" font-weight="700">05   Power architecture | ESPKnack / ESPuno Pi Zero / ESPRanger reference</text>
+<text x="90" y="1163" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#805718" font-weight="700">05   Power architecture</text>
 <rect x="90" y="1195" width="340" height="125" rx="12" fill="#FFFCF2" stroke="#BC7A16" stroke-width="2"/>
 <rect x="91" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="112" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">DC INPUT</text>
@@ -157,12 +156,12 @@
 <rect x="491" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="512" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">SSP9481 SMPS</text>
 <text x="512" y="1274" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Main regulated 5 V</text>
-<text x="512" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Reference circuit to migrate</text>
+<text x="512" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Wide-input DC conversion</text>
 <rect x="890" y="1195" width="340" height="125" rx="12" fill="#FFFCF2" stroke="#BC7A16" stroke-width="2"/>
 <rect x="891" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="912" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">5 V RAIL / AUX</text>
 <text x="912" y="1274" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Auxiliary directly from 5 V</text>
-<text x="912" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">LM2775 omitted</text>
+<text x="912" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Power for peripherals</text>
 <rect x="1290" y="1195" width="340" height="125" rx="12" fill="#FFFCF2" stroke="#BC7A16" stroke-width="2"/>
 <rect x="1291" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="1312" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">NCP167BMX330</text>

@@ -29,7 +29,7 @@
 
 ## Example applications
 
-- Communication gateways between RS485, CAN, serial equipment and Ethernet.
+- Concurrent communication gateways between RS485, CAN, serial equipment and Ethernet.
 - Battery-system monitoring and protocol integration using suitable firmware.
 - Sensor monitoring, local data logging and remote telemetry.
 
