@@ -186,7 +186,7 @@
 <path d="M1678 1265 L1688 1258" stroke="#BC7A16" stroke-width="3" fill="none"/>
 <text x="90" y="1363" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#805718" font-weight="700">OPTIONAL PoE</text>
 <text x="90" y="1399" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#805718" font-weight="400">Ethernet PoE input → isolated converter</text>
-<text x="720" y="1362" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#805718" font-weight="400">DC / PoE / USB power selection and backfeed protection require final design.</text>
+<text x="720" y="1362" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#805718" font-weight="400">DC / PoE / USB power selection with backfeed protection.</text>
 <text x="720" y="1399" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#805718" font-weight="400">PoE isolation and Ethernet magnetics retained. Serial isolated rails provided separately.</text>
 <rect x="60" y="1460" width="2080" height="82" rx="12" fill="#FFFFFF" stroke="#D8DFEB" stroke-width="2"/>
 <path d="M90 1487 L142 1487" stroke="#087F80" stroke-width="5" fill="none"/>
