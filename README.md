@@ -27,7 +27,7 @@
 
 ## Board overview
 
-[![ICAN S3 conceptual devices and interfaces overview, draft 07](Images/ICAN%20S3%20Devices%20and%20Interfaces%20-%20Draft%2007.png)](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces)
+[![ICAN S3 conceptual devices and interfaces overview, revision 1.00](Images/ICAN%20S3%20Devices%20and%20Interfaces%20-%20Revision%201.00.png)](https://github.com/DitroniX/ICAN-S3-ESP32-S3-Isolated-Communications-And-Networking/wiki/Board-Devices-and-Interfaces)
 
 ## Main devices and interfaces
 
