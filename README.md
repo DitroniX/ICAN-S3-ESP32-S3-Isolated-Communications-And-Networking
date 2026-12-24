@@ -37,7 +37,7 @@
 | --- | --- |
 | ESP32-S3-WROOM-1U-N16R8 | Controller, Wi-Fi and Bluetooth LE. |
 | W5500 and microSD | Ethernet and local storage, sharing SPI with separate chip selects. |
-| CA-IS2092W | Galvanically isolated RS485. |
+| CA-IS2092W | Galvanically isolated RS485; DMX / DMX512 with suitable firmware. |
 | CA-IS3062VW | Galvanically isolated CAN with integrated isolated power. |
 | SP3232E | Bipolar RS232 for the selectable isolated TTL/RS232 port. |
 | ADS1115 | Four-channel ADC, including battery-bus voltage monitoring. |
@@ -69,6 +69,7 @@
 - Solar, battery-storage and off-grid monitoring projects.
 - EV-charging equipment and energy-system integration projects.
 - Concurrent communication gateways between RS485, CAN, serial equipment and Ethernet.
+- DMX / DMX512 lighting control and gateways over the isolated RS485 port, using suitable application firmware.
 - Local data logging and remote telemetry.
 
 Supported protocols and integrations depend on the application firmware and connected equipment.
