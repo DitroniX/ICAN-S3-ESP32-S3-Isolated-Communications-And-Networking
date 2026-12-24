@@ -17,7 +17,7 @@
 | Controller | ESP32-S3 with Wi-Fi and Bluetooth LE. |
 | Isolated communications | Independent RS485, CAN and one selectable 3.3 V TTL/RS232 port, with separate isolated signal and power domains. |
 | Networking and storage | W5500 Ethernet and microSD share an SPI bus, using separate chip selects. |
-| Power options | Wide-input DC supply with regulated 5 V and 3.3 V rails, direct 5 V auxiliary output, and optional isolated PoE. |
+| Power options | 5–60 V DC operating range, 75 V maximum input; regulated 5 V and 3.3 V rails, direct 5 V auxiliary output, and optional isolated PoE. |
 | Sensing and expansion | ADS1115 four-channel ADC, including battery-bus voltage monitoring, plus eight TCA6408A expansion I/O. |
 | Dedicated 1-Wire | Three-wire connection for 3.3 V, data and ground; temperature probes are one example use. |
 | Time and board data | DS3231 real-time clock, TMP102 temperature sensing and EEPROM storage. |

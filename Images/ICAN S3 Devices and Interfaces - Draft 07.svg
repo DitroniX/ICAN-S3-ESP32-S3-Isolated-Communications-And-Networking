@@ -150,8 +150,8 @@
 <rect x="90" y="1195" width="340" height="125" rx="12" fill="#FFFCF2" stroke="#BC7A16" stroke-width="2"/>
 <rect x="91" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="112" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">DC INPUT</text>
-<text x="112" y="1274" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">48 V battery bus</text>
-<text x="112" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">Wide-input front end</text>
+<text x="112" y="1274" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">5–60 V DC operating range</text>
+<text x="112" y="1304" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#596579" font-weight="400">75 V maximum input</text>
 <rect x="490" y="1195" width="340" height="125" rx="12" fill="#FFFCF2" stroke="#BC7A16" stroke-width="2"/>
 <rect x="491" y="1207" width="5" height="101" rx="2" fill="#BC7A16" stroke="#BC7A16" stroke-width="2"/>
 <text x="512" y="1238" font-family="Segoe UI,Arial,sans-serif" font-size="26" fill="#BC7A16" font-weight="700">SSP9481 SMPS</text>
